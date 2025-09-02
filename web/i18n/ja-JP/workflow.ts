@@ -1029,6 +1029,14 @@ const translation = {
       responseBodyPlaceholder: 'ここにレスポンスボディを入力してください',
       headers: 'ヘッダー',
     },
+    triggerPlugin: {
+      title: 'プラグイントリガー',
+      configuration: '設定',
+      noPluginSelected: 'プラグインが選択されていません。ワークフローキャンバスでこのトリガーを設定してください。',
+      outputVars: {
+        triggerData: 'プラグイントリガーからのデータ',
+      },
+    },
   },
   tracing: {
     stopBy: '{{user}}によって停止',
