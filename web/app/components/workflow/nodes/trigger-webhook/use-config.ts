@@ -49,12 +49,12 @@ const useConfig = (id: string, payload: WebhookTriggerNodeType) => {
       draft.variables = []
 
     if(hasDuplicateStr(newData.map(item => item.name))) {
-          Toast.notify({
-            type: 'error',
-            message: t('appDebug.varKeyError.keyAlreadyExists', {
-              key: t('appDebug.variableConfig.varName'),
-            }),
-          })
+      Toast.notify({
+        type: 'error',
+        message: t('appDebug.varKeyError.keyAlreadyExists', {
+          key: t('appDebug.variableConfig.varName'),
+        }),
+      })
       return false
     }
 
@@ -76,7 +76,7 @@ const useConfig = (id: string, payload: WebhookTriggerNodeType) => {
 
       if (existingVarIndex >= 0)
         draft.variables[existingVarIndex] = newVar
-       else
+      else
         draft.variables.push(newVar)
     })
 
